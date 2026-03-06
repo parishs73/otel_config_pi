@@ -1,7 +1,7 @@
 #!/bin/bash
 # 1. Configuration - EDIT THESE
-LICENSE_KEY="eu01xx0660541c5c7beac5276283e887FFFFNRAL"
-#"eu01xxd4d6c8966370e6da5139dc374fFFFFNRAL"
+LICENSE_KEY="<Get from Notepad ++>"
+#
 OTLP_ENDPOINT="otlp.eu01.nr-data.net" # Use otlp.eu.nr-data.net for EU region
 OTEL_VERSION="0.147.0"
 # 1b. get machine-id
